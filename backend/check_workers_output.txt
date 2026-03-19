@@ -1,0 +1,13 @@
+[dotenv@17.3.1] injecting env (3) from .env -- tip: ??????  load multiple .env files with { path: ['.env.local', '.env'] }
+Found 11 workers.
+Worker ID: 699a0d91b816f4856a8ed2ca | User Email: suresh@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b0
+Worker ID: 699a0d91b816f4856a8ed2cc | User Email: ankit@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1
+Worker ID: 699a0d91b816f4856a8ed2ce | User Email: ramesh@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b2
+Worker ID: 699a0d91b816f4856a8ed2d0 | User Email: sunil@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b3
+Worker ID: 699a0d91b816f4856a8ed2d2 | User Email: raju@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b4
+Worker ID: 699a114050d5d05c166f5787 | User Email: undefined | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b0
+Worker ID: 699a18e755228a03fa92313f | User Email: rahul.elec@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1
+Worker ID: 699a18e755228a03fa923140 | User Email: amit.elec@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1
+Worker ID: 699a18e755228a03fa923141 | User Email: vikas.elec@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1
+Worker ID: 699a18e755228a03fa923142 | User Email: sanjay.elec@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1
+Worker ID: 699a18e755228a03fa923143 | User Email: deepak.elec@example.com | Onboarding Complete: true | Profession: 699a0d91b816f4856a8ed2b1

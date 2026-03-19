@@ -1,0 +1,131 @@
+{
+  "jobs": [
+    {
+      "id": "6999b7e9bf0572e9ceb38961",
+      "customer": "6999b7e9bf0572e9ceb38951",
+      "created": "2026-02-20T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38965",
+      "customer": "6999b7e9bf0572e9ceb38952",
+      "created": "2026-02-21T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38968",
+      "customer": "6999b7e9bf0572e9ceb38951",
+      "created": "2026-02-21T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3896a",
+      "customer": "6999b7e9bf0572e9ceb38952",
+      "created": "2026-02-20T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3896d",
+      "customer": "6999b7e9bf0572e9ceb38953",
+      "created": "2026-02-20T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38971",
+      "customer": "6999b7e9bf0572e9ceb38954",
+      "created": "2026-02-20T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38974",
+      "customer": "6999b7e9bf0572e9ceb38953",
+      "created": "2026-02-21T13:49:29.770Z"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38977",
+      "customer": "6999b7e9bf0572e9ceb38954",
+      "created": "2026-02-21T13:49:29.770Z"
+    },
+    {
+      "id": "6999b98ad6fc38bd0a719a59",
+      "customer": "6999b96ed6fc38bd0a719a54",
+      "created": "2026-02-21T13:56:26.375Z"
+    },
+    {
+      "id": "6999bc68db27d9c3900a147f",
+      "customer": "6999b96ed6fc38bd0a719a54",
+      "created": "2026-02-21T14:08:40.996Z"
+    }
+  ],
+  "customers": [
+    {
+      "id": "6999b7e9bf0572e9ceb38951",
+      "user": "6999b7e9bf0572e9ceb38945"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38952",
+      "user": "6999b7e9bf0572e9ceb38946"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38953",
+      "user": "6999b7e9bf0572e9ceb38947"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38954",
+      "user": "6999b7e9bf0572e9ceb38948"
+    },
+    {
+      "id": "6999b96ed6fc38bd0a719a54",
+      "user": "6999b96ed6fc38bd0a719a52"
+    }
+  ],
+  "users": [
+    {
+      "id": "6999b7e9bf0572e9ceb38943",
+      "email": "admin@kaamsetu.com"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38945",
+      "email": "priya@example.com",
+      "phone": "9876543001"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38946",
+      "email": "rajesh@example.com",
+      "phone": "9876543002"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38947",
+      "email": "anita@example.com",
+      "phone": "9876543005"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38948",
+      "email": "vikram@example.com",
+      "phone": "9876543006"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb38949",
+      "email": "suresh@example.com",
+      "phone": "9876543003"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3894a",
+      "email": "ankit@example.com",
+      "phone": "9876543004"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3894b",
+      "email": "ramesh@example.com",
+      "phone": "9876543007"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3894c",
+      "email": "sunil@example.com",
+      "phone": "9876543008"
+    },
+    {
+      "id": "6999b7e9bf0572e9ceb3894d",
+      "email": "raju@example.com",
+      "phone": "9876543009"
+    },
+    {
+      "id": "6999b96ed6fc38bd0a719a52",
+      "phone": "8511144585"
+    }
+  ]
+}

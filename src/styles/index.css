@@ -1,0 +1,7 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* ── Global interaction cursors ── */
+button, [role="button"], a { cursor: pointer; }
+button:disabled { cursor: not-allowed; }

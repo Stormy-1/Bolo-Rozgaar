@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "699a0d91b816f4856a8ed2b0",
+    "profession_name": "Plumber",
+    "icon_url": "🔧",
+    "description": "Pipe fitting, leak repairs, bathroom installation",
+    "avg_rate": 350,
+    "__v": 0
+  },
+  {
+    "_id": "699a0d91b816f4856a8ed2b1",
+    "profession_name": "Electrician",
+    "icon_url": "⚡",
+    "description": "Wiring, panel installation, appliance repair",
+    "avg_rate": 400,
+    "__v": 0
+  },
+  {
+    "_id": "699a0d91b816f4856a8ed2b2",
+    "profession_name": "Carpenter",
+    "icon_url": "🪚",
+    "description": "Furniture, doors, wooden fixtures",
+    "avg_rate": 300,
+    "__v": 0
+  },
+  {
+    "_id": "699a0d91b816f4856a8ed2b3",
+    "profession_name": "Painter",
+    "icon_url": "🖌️",
+    "description": "Interior and exterior painting",
+    "avg_rate": 250,
+    "__v": 0
+  },
+  {
+    "_id": "699a0d91b816f4856a8ed2b4",
+    "profession_name": "Cleaner",
+    "icon_url": "🧹",
+    "description": "Home and office deep cleaning",
+    "avg_rate": 200,
+    "__v": 0
+  },
+  {
+    "_id": "699a0d91b816f4856a8ed2b5",
+    "profession_name": "AC Technician",
+    "icon_url": "❄️",
+    "description": "AC installation, service and repair",
+    "avg_rate": 500,
+    "__v": 0
+  }
+]

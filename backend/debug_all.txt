@@ -1,0 +1,25 @@
+--- ALL USERS WITH ROLE WORKER ---
+User: Suresh Plumber | ID: 699a0d91b816f4856a8ed2bd | Email: suresh@example.com
+User: Ankit Electric | ID: 699a0d91b816f4856a8ed2be | Email: ankit@example.com
+User: Ramesh Carpenter | ID: 699a0d91b816f4856a8ed2bf | Email: ramesh@example.com
+User: Sunil Painter | ID: 699a0d91b816f4856a8ed2c0 | Email: sunil@example.com
+User: Raju Cleaner | ID: 699a0d91b816f4856a8ed2c1 | Email: raju@example.com
+User: abhishek | ID: 699a114050d5d05c166f5785 | Email: undefined
+User: Rahul Electrician | ID: 699a18e755228a03fa923139 | Email: rahul.elec@example.com
+User: Amit Power Services | ID: 699a18e755228a03fa92313a | Email: amit.elec@example.com
+User: Vikas Sparks | ID: 699a18e755228a03fa92313b | Email: vikas.elec@example.com
+User: Sanjay Wires | ID: 699a18e755228a03fa92313c | Email: sanjay.elec@example.com
+User: Deepak Fixes | ID: 699a18e755228a03fa92313d | Email: deepak.elec@example.com
+
+--- ALL WORKER PROFILES ---
+Worker ID: 699a0d91b816f4856a8ed2ca | UserID: 699a0d91b816f4856a8ed2bd | Prof: Plumber
+Worker ID: 699a0d91b816f4856a8ed2cc | UserID: 699a0d91b816f4856a8ed2be | Prof: Electrician
+Worker ID: 699a0d91b816f4856a8ed2ce | UserID: 699a0d91b816f4856a8ed2bf | Prof: Carpenter
+Worker ID: 699a0d91b816f4856a8ed2d0 | UserID: 699a0d91b816f4856a8ed2c0 | Prof: Painter
+Worker ID: 699a0d91b816f4856a8ed2d2 | UserID: 699a0d91b816f4856a8ed2c1 | Prof: Cleaner
+Worker ID: 699a114050d5d05c166f5787 | UserID: 699a114050d5d05c166f5785 | Prof: Mechanic
+Worker ID: 699a18e755228a03fa92313f | UserID: 699a18e755228a03fa923139 | Prof: Electrician
+Worker ID: 699a18e755228a03fa923140 | UserID: 699a18e755228a03fa92313a | Prof: Electrician
+Worker ID: 699a18e755228a03fa923141 | UserID: 699a18e755228a03fa92313b | Prof: Electrician
+Worker ID: 699a18e755228a03fa923142 | UserID: 699a18e755228a03fa92313c | Prof: Electrician
+Worker ID: 699a18e755228a03fa923143 | UserID: 699a18e755228a03fa92313d | Prof: Electrician
